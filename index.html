@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RainorShine</title>
+    <link rel="stylesheet" href="weather.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="weather-card">
+        <h1 class="city-name">
+          <input type="text" class="city-input" /> <button>Search</button>
+        </h1>
+        <div class="weather-icon">
+          <img id="icon" src="weather-news.png" alt="weather icon" />
+          <h3 class="detail"></h3>
+        </div>
+        <div class="temperature" id="temp">Enter City</div>
+        <div class="details">
+          <div><strong>Humidity:</strong> <span id="humidity">--%</span></div>
+          <div><strong>Wind:</strong> <span id="wind">-- km/h</span></div>
+        </div>
+      </div>
+    </div>
+    <script src="weather.js"></script>
+  </body>
+</html>

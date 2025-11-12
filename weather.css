@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #2c3e50, #3498db);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px 40px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+.city-name {
+  display: flex;
+}
+.city-name input{
+    color: white;
+    height: 3.3rem;
+    font-size: 1.2rem;
+    padding-left: 4px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3)
+}
+
+.city-name button{
+    color: white;
+    height: 3.3rem;
+    width: 5.3rem;
+    font-size: 1rem;
+    margin-left: 4px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(11, 247, 156, 0.4);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3)
+}
+
+.city-name button:hover{
+    background-color: rgba(11, 247, 156, 0.6);
+    cursor: pointer;
+    background-color: #0f9a7e;
+    transition: all 0.3s;
+}
+
+.weather-icon{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.weather-icon img {
+  width: 80px;
+  height: 80px;
+  margin: 15px 0;
+}
+
+.temperature {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.description {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;;
+  background-color: rgba(5, 72, 80, 0.6);
+  border: 2px solid rgb(16, 112, 157);
+  border-top: 5px solid rgb(1, 41, 54);
+  margin: 0 auto;
+  animation: spin 1s linear infinite;
+}
+
+.details {
+  font-size: 0.95rem;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 400px) {
+  .weather-card {
+    padding: 20px;
+  }
+
+  .temperature {
+    font-size: 2rem;
+  }
+}
